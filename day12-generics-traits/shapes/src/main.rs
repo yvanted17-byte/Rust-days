@@ -1,3 +1,6 @@
-// main.rs – shapes (Day 12)
-// This file is empty on purpose: write your code here.
-// The requirements are in the README.md of this day's folder.
+// shapes, Day 12: src/main.rs
+// What to build is in the Day 12 README.
+
+fn main() {
+    // TODO
+}

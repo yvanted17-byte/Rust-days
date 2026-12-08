@@ -1,34 +1,30 @@
-# Day 02 – Programming a Guessing Game
+# Day 02 - Programming a Guessing Game
 
-[⬅ Previous day](../day01-setup-hello-cargo/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day03-variables-types-functions/README.md)
+[← Day 01](../day01-setup-hello-cargo/README.md) | [Overview](../README.md) | [Day 03 →](../day03-variables-types-functions/README.md)
 
-**Time:** about 2–3 hours (1 h reading · 30 min practice · 1–1.5 h mini project)
+**Time:** 2-3 hours
 
-## 📖 1. Read
+## Reading
 
 - [Ch. 2 Guessing Game](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html)
 
-> Tip: type every code example yourself. Do not copy-paste. Your fingers learn too.
-
-## 🎯 2. Goals for today
+## Goals
 
 - Read user input
 - Use an external crate (`rand`)
 - Compare values with `match` and loop with `loop`
 
-## 🧠 3. Key concepts (simple words)
+## Key ideas
 
-| Concept | What it means |
+| Concept | Meaning |
 |---|---|
 | `let / let mut` | variables are immutable unless you write `mut` |
-| `String::new() and read_line` | read text from the keyboard |
+| `String::new()` and `read_line` | read text from the keyboard |
 | `parse::<u32>()` | turn text into a number |
-| `match + Ordering` | react to Less / Greater / Equal |
-| `Cargo.toml [dependencies]` | how to add a crate |
+| `match` + `Ordering` | react to Less / Greater / Equal |
+| `[dependencies]` in `Cargo.toml` | how to add a crate |
 
-## 💡 Code example explained
-
-Read the code first, then the explanation under it. Type it yourself and run it.
+## Example
 
 ```rust
 use std::io;
@@ -50,33 +46,27 @@ fn main() {
 }
 ```
 
-**What happens here:**
-
-- `use std::io;` – brings the input/output library into scope.
-- `let mut` – `mut` means the value may change. Without it Rust refuses changes.
+- `use std::io;`: brings the input/output library into scope.
+- `let mut`: `mut` means the value may change. Without it Rust refuses changes.
 - `.trim()` removes the Enter key (`\n`) at the end; `.parse()` tries to turn text into a number.
 - `match` checks the result: `Ok(num)` = success, `Err(_)` = failure (`_` means 'I don't care what the error is').
-- `let guess: u32 = ...` – *shadowing*: a new variable `guess` (number) replaces the old one (text).
+- `let guess: u32 = ...` is called *shadowing*. A new variable `guess` (a number) replaces the old one (text).
 
-## ✍️ 4. Quick practice (warm-up)
+## Warm-up
 
 - [ ] Type the book's guessing game yourself (do not copy-paste)
 - [ ] Break it on purpose (type letters) and read the error
 
-## 🛠 5. Mini project: `guess-plus`
+## Project: `guess-plus`
 
-**Goal:** An improved guessing game.
+The guessing game from the book, but better: difficulty levels, an attempt limit and a replay option.
 
-Create it inside this folder: `day02-guessing-game/guess-plus/`
-
-### 📁 Starter files (empty – you write the code)
-
-Open a terminal in `guess-plus/` and run `cargo run` when you have written code.
+Everything goes in [`guess-plus/`](guess-plus/). `Cargo.toml` is already set up and the code files are empty. Run it with `cargo run` from inside that folder.
 
 - [`Cargo.toml`](guess-plus/Cargo.toml)
 - [`src/main.rs`](guess-plus/src/main.rs)
 
-### Requirements (do them in this order)
+### Steps
 
 1. [ ] Ask for a difficulty: 1 = numbers 1-10, 2 = 1-100, 3 = 1-1000
 2. [ ] Count the attempts and print them when the user wins
@@ -84,7 +74,7 @@ Open a terminal in `guess-plus/` and run `cargo run` when you have written code.
 4. [ ] Give a limit of attempts (e.g. 5, 7, 10 by difficulty); print `Game over, the number was X` when it is reached
 5. [ ] At the end ask `Play again? (y/n)`
 
-### Example of how it should look
+### Expected output (roughly)
 
 ```text
 Choose difficulty (1-3): 2
@@ -97,25 +87,23 @@ You win in 2 attempts!
 Play again? (y/n): n
 ```
 
-### ⭐ Bonus (only if you have time)
+### Bonus
 
 Save the best score (fewest attempts) while the program runs and print it each round.
 
-## ✅ 6. Self-check – did I gain the skills?
-
-Tick every box before you mark the day as done in the overview table.
+## Checklist
 
 - [ ] I understand why `guess` needs `mut`
 - [ ] I can add a crate to Cargo.toml
 - [ ] I can explain what `match` does
-- [ ] I can explain today's topic out loud in 2 minutes (practise presenting!)
-- [ ] I committed and pushed my code: `git add . && git commit -m "Day 02 done" && git push`
+- [ ] I can explain today's topic out loud in 2 minutes (presenting practice)
+- [ ] Code is committed and pushed
 
-## 📝 7. My notes
+## My notes
 
-**Date finished:** 
+**Finished on:**
 
-**What I learned (3 sentences in my own words):**
+**What I learned (in my own words):**
 
 - 
 
@@ -123,10 +111,10 @@ Tick every box before you mark the day as done in the overview table.
 
 - 
 
-**Questions I still have:**
+**Open questions:**
 
 - 
 
 ---
 
-[⬅ Previous day](../day01-setup-hello-cargo/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day03-variables-types-functions/README.md)
+[← Day 01](../day01-setup-hello-cargo/README.md) | [Overview](../README.md) | [Day 03 →](../day03-variables-types-functions/README.md)

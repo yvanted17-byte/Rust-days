@@ -1,3 +1,6 @@
-// main.rs – tested-stack (Day 14)
-// This file is empty on purpose: write your code here.
-// The requirements are in the README.md of this day's folder.
+// tested-stack, Day 14: src/main.rs
+// What to build is in the Day 14 README.
+
+fn main() {
+    // TODO
+}

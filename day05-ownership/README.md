@@ -1,34 +1,30 @@
-# Day 05 – Ownership (the most important Rust idea)
+# Day 05 - Ownership
 
-[⬅ Previous day](../day04-control-flow/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day06-references-slices/README.md)
+[← Day 04](../day04-control-flow/README.md) | [Overview](../README.md) | [Day 06 →](../day06-references-slices/README.md)
 
-**Time:** about 2–3 hours (1 h reading · 30 min practice · 1–1.5 h mini project)
+**Time:** about 3 hours (ownership takes a while to click)
 
-## 📖 1. Read
+## Reading
 
 - [Ch. 4.1 What is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)
 
-> Tip: type every code example yourself. Do not copy-paste. Your fingers learn too.
-
-## 🎯 2. Goals for today
+## Goals
 
 - Know the 3 ownership rules
 - Understand move vs clone vs copy
 - Understand stack vs heap at a simple level
 
-## 🧠 3. Key concepts (simple words)
+## Key ideas
 
-| Concept | What it means |
+| Concept | Meaning |
 |---|---|
-| `Rule 1` | each value has one owner |
-| `Rule 2` | only one owner at a time |
-| `Rule 3` | when the owner leaves the scope, the value is dropped |
-| `Move` | `let b = a;` – `a` is no longer valid for String |
-| `Copy types` | integers, bool, char are copied, not moved |
+| Rule 1 | each value has one owner |
+| Rule 2 | only one owner at a time |
+| Rule 3 | when the owner leaves the scope, the value is dropped |
+| Move | after `let b = a;` the old `a` can't be used anymore (for a `String`) |
+| Copy types | integers, bool, char are copied, not moved |
 
-## 💡 Code example explained
-
-Read the code first, then the explanation under it. Type it yourself and run it.
+## Example
 
 ```rust
 fn take(s: String) {           // s becomes the owner
@@ -50,32 +46,26 @@ fn main() {
 }
 ```
 
-**What happens here:**
+- Every value has one owner. When the owner goes out of `{ }`, the value is freed.
+- `let b = a;` for a `String` moves it, so `a` can't be used anymore. This prevents freeing memory twice.
+- `.clone()` makes a deep copy. That costs time and memory, so only use it when you really need it.
+- Simple types (`i32`, `bool`, `char`, `f64`) live on the stack and are just copied.
 
-- Every value has **one owner**. When the owner goes out of `{ }`, the value is freed.
-- `let b = a;` for a `String` **moves** it – `a` can't be used anymore. This prevents freeing memory twice.
-- `.clone()` makes a deep copy – costs time and memory, so use it only when needed.
-- Simple types (`i32`, `bool`, `char`, `f64`) live on the stack and are just **copied**.
-
-## ✍️ 4. Quick practice (warm-up)
+## Warm-up
 
 - [ ] Write code that moves a String and try to use the old variable. Read the compiler error carefully
 - [ ] Fix it once with `.clone()`
 
-## 🛠 5. Mini project: `ownership-lab`
+## Project: `ownership-lab`
 
-**Goal:** A program that SHOWS ownership with comments explaining each step.
+A program that shows ownership in action, with a comment on every step saying who owns what.
 
-Create it inside this folder: `day05-ownership/ownership-lab/`
-
-### 📁 Starter files (empty – you write the code)
-
-Open a terminal in `ownership-lab/` and run `cargo run` when you have written code.
+Everything goes in [`ownership-lab/`](ownership-lab/). `Cargo.toml` is already set up and the code files are empty. Run it with `cargo run` from inside that folder.
 
 - [`Cargo.toml`](ownership-lab/Cargo.toml)
 - [`src/main.rs`](ownership-lab/src/main.rs)
 
-### Requirements (do them in this order)
+### Steps
 
 1. [ ] Function `take(s: String)` that prints and takes ownership
 2. [ ] Function `give() -> String` that creates and returns a String
@@ -83,34 +73,32 @@ Open a terminal in `ownership-lab/` and run `cargo run` when you have written co
 4. [ ] In `main`, call them and write a comment above each line: who is the owner now?
 5. [ ] Add 3 lines that would NOT compile, commented out, each with the compiler error message copied as a comment
 
-### Example of how it should look
+### Example
 
-```text
+```rust
 // s1 owns "hello"
 let s1 = give();
 // s1 is moved into take(); s1 can't be used anymore
 take(s1);
 ```
 
-### ⭐ Bonus (only if you have time)
+### Bonus
 
 Write a short `EXPLANATION.md` in your own words (5-10 sentences) about ownership.
 
-## ✅ 6. Self-check – did I gain the skills?
-
-Tick every box before you mark the day as done in the overview table.
+## Checklist
 
 - [ ] I can say the 3 rules without looking
 - [ ] I know why `i32` is copied but `String` is moved
 - [ ] I read and understood at least 3 compiler errors
-- [ ] I can explain today's topic out loud in 2 minutes (practise presenting!)
-- [ ] I committed and pushed my code: `git add . && git commit -m "Day 05 done" && git push`
+- [ ] I can explain today's topic out loud in 2 minutes (presenting practice)
+- [ ] Code is committed and pushed
 
-## 📝 7. My notes
+## My notes
 
-**Date finished:** 
+**Finished on:**
 
-**What I learned (3 sentences in my own words):**
+**What I learned (in my own words):**
 
 - 
 
@@ -118,10 +106,10 @@ Tick every box before you mark the day as done in the overview table.
 
 - 
 
-**Questions I still have:**
+**Open questions:**
 
 - 
 
 ---
 
-[⬅ Previous day](../day04-control-flow/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day06-references-slices/README.md)
+[← Day 04](../day04-control-flow/README.md) | [Overview](../README.md) | [Day 06 →](../day06-references-slices/README.md)

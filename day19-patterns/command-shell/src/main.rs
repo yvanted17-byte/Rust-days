@@ -1,3 +1,6 @@
-// main.rs – command-shell (Day 19)
-// This file is empty on purpose: write your code here.
-// The requirements are in the README.md of this day's folder.
+// command-shell, Day 19: src/main.rs
+// What to build is in the Day 19 README.
+
+fn main() {
+    // TODO
+}

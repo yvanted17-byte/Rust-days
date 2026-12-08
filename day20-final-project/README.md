@@ -1,33 +1,29 @@
-# Day 20 – Final Project: Todo CLI with file storage
+# Day 20 - Final Project: Todo CLI
 
-[⬅ Previous day](../day19-patterns/README.md) · [🏠 Overview](../README.md)
+[← Day 19](../day19-patterns/README.md) | [Overview](../README.md)
 
-**Time:** about 2–3 hours (1 h reading · 30 min practice · 1–1.5 h mini project)
+**Time:** 5-6 hours, split over two sessions if needed
 
-## 📖 1. Read
+## Reading
 
-- [Ch. 17 OOP features (skim)](https://doc.rust-lang.org/book/ch17-00-oop.html)
-- [Ch. 21 Final Project: Web Server (optional)](https://doc.rust-lang.org/book/ch21-00-final-project-a-web-server.html)
+- [Ch. 18 Object-Oriented Programming Features](https://doc.rust-lang.org/book/ch18-00-oop.html) (skim it)
+- [Ch. 21 Final Project: Building a Multithreaded Web Server](https://doc.rust-lang.org/book/ch21-00-final-project-a-web-server.html) (optional)
 
-> Tip: type every code example yourself. Do not copy-paste. Your fingers learn too.
-
-## 🎯 2. Goals for today
+## Goals
 
 - Combine everything: structs, enums, errors, collections, modules, tests
 - Save and load data from a file
 - Write a real README for a project
 
-## 🧠 3. Key concepts (simple words)
+## Key ideas
 
-| Concept | What it means |
+| Concept | Meaning |
 |---|---|
-| `Project structure` | lib.rs + modules + main.rs |
-| `Persistence` | save state to a file and load it at start |
-| `Documentation` | `///` doc comments and `cargo doc --open` |
+| Project structure | `lib.rs` + modules + `main.rs` |
+| Persistence | save state to a file and load it at start |
+| Documentation | `///` doc comments and `cargo doc --open` |
 
-## 💡 Code example explained
-
-Read the code first, then the explanation under it. Type it yourself and run it.
+## Example
 
 ```rust
 // src/task.rs
@@ -55,26 +51,20 @@ pub fn save(path: &str, tasks: &[Task]) -> std::io::Result<()> {
 }
 ```
 
-**What happens here:**
-
-- Split the project: `task.rs` (data), `storage.rs` (file), `commands.rs` (user commands), `main.rs` (loop only).
-- `///` is a **doc comment** – `cargo doc --open` turns it into a website.
+- Split the project: `task.rs` (data), `storage.rs` (file), `commands.rs` (user commands), `errors.rs` (error type), `main.rs` (loop only).
+- `///` is a doc comment. `cargo doc --open` turns these comments into a website.
 - `to_line` / a matching `from_line` function convert a task to text and back. This is how data survives a restart.
-- `std::io::Result<()>` – returns nothing on success, an error if writing fails. Use `?` in callers.
+- `std::io::Result<()>`: returns nothing on success, an error if writing fails. Use `?` in callers.
 
-## ✍️ 4. Quick practice (warm-up)
+## Warm-up
 
 - [ ] Plan the project on paper first: which structs, which enums, which modules?
 
-## 🛠 5. Mini project: `todo-cli`
+## Project: `todo-cli`
 
-**Goal:** A todo app you can actually use every day.
+A todo app I can actually use every day. This is where everything from the last 19 days comes together.
 
-Create it inside this folder: `day20-final-project/todo-cli/`
-
-### 📁 Starter files (empty – you write the code)
-
-Open a terminal in `todo-cli/` and run `cargo run` when you have written code.
+Everything goes in [`todo-cli/`](todo-cli/). `Cargo.toml` is already set up and the code files are empty. Run it with `cargo run` from inside that folder.
 
 - [`Cargo.toml`](todo-cli/Cargo.toml)
 - [`src/main.rs`](todo-cli/src/main.rs)
@@ -84,17 +74,17 @@ Open a terminal in `todo-cli/` and run `cargo run` when you have written code.
 - [`src/commands.rs`](todo-cli/src/commands.rs)
 - [`src/errors.rs`](todo-cli/src/errors.rs)
 
-### Requirements (do them in this order)
+### Steps
 
-1. [ ] Commands: `add <text>`, `list`, `done <id>`, `remove <id>`, `clear-done`, `quit`
+1. [ ] Commands: `add <text>` (optional `--low` or `--high`, default is medium), `list`, `done <id>`, `remove <id>`, `clear-done`, `quit`
 2. [ ] `struct Task { id: u32, text: String, done: bool, priority: Priority }` with `enum Priority { Low, Medium, High }`
 3. [ ] Save to `tasks.txt` after every change and load at start (simple format: `id|done|priority|text`)
-4. [ ] Custom error enum + `?` for all file and parse errors
-5. [ ] Modules: `task.rs`, `storage.rs`, `commands.rs`
+4. [ ] Own error enum in `errors.rs`, and `?` for all file and parse errors
+5. [ ] Modules: `task.rs`, `storage.rs`, `commands.rs`, `errors.rs`, all declared in `lib.rs`
 6. [ ] At least 10 tests
 7. [ ] A project README with usage examples
 
-### Example of how it should look
+### Expected output (roughly)
 
 ```text
 > add Learn lifetimes --high
@@ -105,26 +95,24 @@ Added task 3
 [ ] 3 (H) Learn lifetimes
 ```
 
-### ⭐ Bonus (only if you have time)
+### Bonus
 
 Use the `serde` + `serde_json` crates to store tasks as JSON, or `clap` for argument parsing.
 
-## ✅ 6. Self-check – did I gain the skills?
-
-Tick every box before you mark the day as done in the overview table.
+## Checklist
 
 - [ ] Data survives a restart
 - [ ] 10+ tests pass
 - [ ] No `unwrap()` on user input or files
 - [ ] README explains how to use it
-- [ ] I can explain today's topic out loud in 2 minutes (practise presenting!)
-- [ ] I committed and pushed my code: `git add . && git commit -m "Day 20 done" && git push`
+- [ ] I can explain today's topic out loud in 2 minutes (presenting practice)
+- [ ] Code is committed and pushed
 
-## 📝 7. My notes
+## My notes
 
-**Date finished:** 
+**Finished on:**
 
-**What I learned (3 sentences in my own words):**
+**What I learned (in my own words):**
 
 - 
 
@@ -132,10 +120,10 @@ Tick every box before you mark the day as done in the overview table.
 
 - 
 
-**Questions I still have:**
+**Open questions:**
 
 - 
 
 ---
 
-[⬅ Previous day](../day19-patterns/README.md) · [🏠 Overview](../README.md)
+[← Day 19](../day19-patterns/README.md) | [Overview](../README.md)

@@ -1,3 +1,6 @@
-// main.rs – enum-calculator (Day 08)
-// This file is empty on purpose: write your code here.
-// The requirements are in the README.md of this day's folder.
+// enum-calculator, Day 08: src/main.rs
+// What to build is in the Day 08 README.
+
+fn main() {
+    // TODO
+}

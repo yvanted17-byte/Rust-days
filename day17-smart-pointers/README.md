@@ -1,35 +1,31 @@
-# Day 17 – Smart Pointers: Box, Rc, RefCell
+# Day 17 - Smart Pointers: Box, Rc, RefCell
 
-[⬅ Previous day](../day16-closures-iterators/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day18-concurrency/README.md)
+[← Day 16](../day16-closures-iterators/README.md) | [Overview](../README.md) | [Day 18 →](../day18-concurrency/README.md)
 
-**Time:** about 2–3 hours (1 h reading · 30 min practice · 1–1.5 h mini project)
+**Time:** 3-4 hours
 
-## 📖 1. Read
+## Reading
 
 - [Ch. 15.1 Box<T>](https://doc.rust-lang.org/book/ch15-01-box.html)
 - [Ch. 15.4 Rc<T>](https://doc.rust-lang.org/book/ch15-04-rc.html)
 - [Ch. 15.5 RefCell<T>](https://doc.rust-lang.org/book/ch15-05-interior-mutability.html)
 
-> Tip: type every code example yourself. Do not copy-paste. Your fingers learn too.
-
-## 🎯 2. Goals for today
+## Goals
 
 - Use Box for recursive types
 - Share ownership with Rc
 - Mutate shared data with RefCell
 
-## 🧠 3. Key concepts (simple words)
+## Key ideas
 
-| Concept | What it means |
+| Concept | Meaning |
 |---|---|
 | `Box<T>` | put data on the heap |
 | `Rc<T>` | several owners, counted (single thread) |
 | `RefCell<T>` | borrow rules checked at runtime |
 | `Rc<RefCell<T>>` | shared AND mutable |
 
-## 💡 Code example explained
-
-Read the code first, then the explanation under it. Type it yourself and run it.
+## Example
 
 ```rust
 use std::cell::RefCell;
@@ -50,39 +46,33 @@ fn main() {
 }
 ```
 
-**What happens here:**
-
 - `Box<T>` puts data on the heap. Needed for recursive types (a list inside a list).
 - `Rc<T>` = *reference counted*: several owners share one value. Freed when the last owner is gone.
 - `RefCell<T>` allows changing data even when it's shared; the rules are checked while running.
-- `Rc::clone` doesn't copy the data – it only increases the owner counter.
+- `Rc::clone` doesn't copy the data. It only increases the owner counter.
 
-## ✍️ 4. Quick practice (warm-up)
+## Warm-up
 
 - [ ] The cons list from the book
 
-## 🛠 5. Mini project: `linked-structures`
+## Project: `linked-structures`
 
-**Goal:** Build a linked list and a small family tree.
+A linked list and a small family tree, built with `Box`, `Rc` and `RefCell`.
 
-Create it inside this folder: `day17-smart-pointers/linked-structures/`
-
-### 📁 Starter files (empty – you write the code)
-
-Open a terminal in `linked-structures/` and run `cargo run` when you have written code.
+Everything goes in [`linked-structures/`](linked-structures/). `Cargo.toml` is already set up and the code files are empty. Run it with `cargo run` from inside that folder.
 
 - [`Cargo.toml`](linked-structures/Cargo.toml)
 - [`src/main.rs`](linked-structures/src/main.rs)
 
-### Requirements (do them in this order)
+### Steps
 
 1. [ ] Linked list: `enum List { Node(i32, Box<List>), Nil }` with `push`, `sum`, `print`
 2. [ ] Family tree: `struct Person { name: String, children: RefCell<Vec<Rc<Person>>> }`
-3. [ ] Create a grandparent → 2 parents → 3 children tree
+3. [ ] Create a grandparent -> 2 parents -> 3 children tree
 4. [ ] Print the tree with indentation (recursive function)
 5. [ ] Print `Rc::strong_count` for one child and explain the number in a comment
 
-### Example of how it should look
+### Expected output (roughly)
 
 ```text
 Oma
@@ -93,25 +83,23 @@ Oma
     Jonas
 ```
 
-### ⭐ Bonus (only if you have time)
+### Bonus
 
 Add `parent: RefCell<Weak<Person>>` and print a child's parent.
 
-## ✅ 6. Self-check – did I gain the skills?
-
-Tick every box before you mark the day as done in the overview table.
+## Checklist
 
 - [ ] I know when to use Box vs Rc
 - [ ] I used RefCell::borrow_mut
 - [ ] I can explain strong_count
-- [ ] I can explain today's topic out loud in 2 minutes (practise presenting!)
-- [ ] I committed and pushed my code: `git add . && git commit -m "Day 17 done" && git push`
+- [ ] I can explain today's topic out loud in 2 minutes (presenting practice)
+- [ ] Code is committed and pushed
 
-## 📝 7. My notes
+## My notes
 
-**Date finished:** 
+**Finished on:**
 
-**What I learned (3 sentences in my own words):**
+**What I learned (in my own words):**
 
 - 
 
@@ -119,10 +107,10 @@ Tick every box before you mark the day as done in the overview table.
 
 - 
 
-**Questions I still have:**
+**Open questions:**
 
 - 
 
 ---
 
-[⬅ Previous day](../day16-closures-iterators/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day18-concurrency/README.md)
+[← Day 16](../day16-closures-iterators/README.md) | [Overview](../README.md) | [Day 18 →](../day18-concurrency/README.md)

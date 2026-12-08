@@ -1,34 +1,30 @@
-# Day 08 – Enums, Option and match
+# Day 08 - Enums, Option and match
 
-[⬅ Previous day](../day07-structs/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day09-modules-crates/README.md)
+[← Day 07](../day07-structs/README.md) | [Overview](../README.md) | [Day 09 →](../day09-modules-crates/README.md)
 
-**Time:** about 2–3 hours (1 h reading · 30 min practice · 1–1.5 h mini project)
+**Time:** 2-3 hours
 
-## 📖 1. Read
+## Reading
 
 - [Ch. 6.1 Defining an Enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html)
 - [Ch. 6.2 match](https://doc.rust-lang.org/book/ch06-02-match.html)
 - [Ch. 6.3 if let](https://doc.rust-lang.org/book/ch06-03-if-let.html)
 
-> Tip: type every code example yourself. Do not copy-paste. Your fingers learn too.
-
-## 🎯 2. Goals for today
+## Goals
 
 - Define enums with data
 - Use `Option<T>` instead of null
 - Match all cases, use `_` and `if let`
 
-## 🧠 3. Key concepts (simple words)
+## Key ideas
 
-| Concept | What it means |
+| Concept | Meaning |
 |---|---|
-| `Enum with data` | `enum Msg { Quit, Move { x: i32, y: i32 }, Write(String) }` |
+| Enum with data | `enum Msg { Quit, Move { x: i32, y: i32 }, Write(String) }` |
 | `Option<T>` | `Some(value)` or `None` |
-| `Exhaustive match` | the compiler forces you to handle every case |
+| Exhaustive match | the compiler forces you to handle every case |
 
-## 💡 Code example explained
-
-Read the code first, then the explanation under it. Type it yourself and run it.
+## Example
 
 ```rust
 enum Operation {
@@ -55,41 +51,35 @@ fn main() {
 }
 ```
 
-**What happens here:**
-
-- An `enum` is a type that is **one of several variants**. Variants can carry data.
-- `Option<f64>` is either `Some(number)` or `None`. Rust has no `null` – this replaces it.
-- `match` must handle **every** variant, otherwise it doesn't compile. This avoids forgotten cases.
+- An `enum` is a type that is one of several variants. Variants can carry data.
+- `Option<f64>` is either `Some(number)` or `None`. Rust has no `null`, this is what you use instead.
+- `match` must handle every variant, otherwise it doesn't compile. This avoids forgotten cases.
 - `if b == 0.0` after a pattern is a *guard*: an extra condition.
 - `if let` is a short `match` when you only care about one case.
 
-## ✍️ 4. Quick practice (warm-up)
+## Warm-up
 
 - [ ] Enum `Coin` with value_in_cents (book)
 - [ ] `fn plus_one(x: Option<i32>) -> Option<i32>`
 
-## 🛠 5. Mini project: `enum-calculator`
+## Project: `enum-calculator`
 
-**Goal:** A calculator built around an enum.
+A calculator where every operation is an enum variant.
 
-Create it inside this folder: `day08-enums-match/enum-calculator/`
-
-### 📁 Starter files (empty – you write the code)
-
-Open a terminal in `enum-calculator/` and run `cargo run` when you have written code.
+Everything goes in [`enum-calculator/`](enum-calculator/). `Cargo.toml` is already set up and the code files are empty. Run it with `cargo run` from inside that folder.
 
 - [`Cargo.toml`](enum-calculator/Cargo.toml)
 - [`src/main.rs`](enum-calculator/src/main.rs)
 
-### Requirements (do them in this order)
+### Steps
 
 1. [ ] `enum Operation { Add(f64, f64), Sub(f64, f64), Mul(f64, f64), Div(f64, f64) }`
-2. [ ] `fn calculate(op: Operation) -> Option<f64>` – return `None` for division by zero
+2. [ ] `fn calculate(op: Operation) -> Option<f64>` that returns `None` for division by zero
 3. [ ] Parse input like `3 * 4` into an Operation (split by spaces)
 4. [ ] Use `match` to print the result or `Error: division by zero`
 5. [ ] Add an `enum Command { Calc(Operation), Help, Quit }` for the main loop
 
-### Example of how it should look
+### Expected output (roughly)
 
 ```text
 > 3 * 4
@@ -101,25 +91,23 @@ Use: number op number
 > quit
 ```
 
-### ⭐ Bonus (only if you have time)
+### Bonus
 
 Add `Pow(f64, f64)` and `Sqrt(f64)` (None for negative numbers).
 
-## ✅ 6. Self-check – did I gain the skills?
-
-Tick every box before you mark the day as done in the overview table.
+## Checklist
 
 - [ ] I never used `unwrap()` on user input
 - [ ] My match handles every variant
 - [ ] I used `if let` at least once
-- [ ] I can explain today's topic out loud in 2 minutes (practise presenting!)
-- [ ] I committed and pushed my code: `git add . && git commit -m "Day 08 done" && git push`
+- [ ] I can explain today's topic out loud in 2 minutes (presenting practice)
+- [ ] Code is committed and pushed
 
-## 📝 7. My notes
+## My notes
 
-**Date finished:** 
+**Finished on:**
 
-**What I learned (3 sentences in my own words):**
+**What I learned (in my own words):**
 
 - 
 
@@ -127,10 +115,10 @@ Tick every box before you mark the day as done in the overview table.
 
 - 
 
-**Questions I still have:**
+**Open questions:**
 
 - 
 
 ---
 
-[⬅ Previous day](../day07-structs/README.md) · [🏠 Overview](../README.md) · [Next day ➡](../day09-modules-crates/README.md)
+[← Day 07](../day07-structs/README.md) | [Overview](../README.md) | [Day 09 →](../day09-modules-crates/README.md)

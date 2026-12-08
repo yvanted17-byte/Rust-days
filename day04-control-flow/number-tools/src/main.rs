@@ -1,3 +1,6 @@
-// main.rs – number-tools (Day 04)
-// This file is empty on purpose: write your code here.
-// The requirements are in the README.md of this day's folder.
+// number-tools, Day 04: src/main.rs
+// What to build is in the Day 04 README.
+
+fn main() {
+    // TODO
+}
