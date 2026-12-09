@@ -53,6 +53,7 @@ Every day folder has the same parts:
   - Level 2: a bit more thinking
   - Level 3: harder, optional when I'm short on time
 - **A project**: a Cargo project in its own folder. `Cargo.toml` is ready and the code files are empty, so I write everything myself.
+- **A `solutions/` folder** where anyone can share their exercises and project code, each person in a folder with their GitHub username.
 
 ## How I work through a day
 
@@ -82,6 +83,17 @@ If I don't finish a day in one session, I continue next time. Being consistent m
    ```
 
 5. Extra practice when I have time: [Rustlings](https://github.com/rust-lang/rustlings) (small exercises) and [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+## Contributing
+
+Learning together is more fun, so everyone is welcome to join, beginners too. You can:
+
+- share your solutions in the `solutions/` folder of any day
+- fix typos, unclear explanations or broken code examples
+- add exercises, project ideas or translations
+- pick one of the [open issues](https://github.com/yvanted17-byte/Rust-days/issues), the ones labelled `good first issue` are a good start
+
+[CONTRIBUTING.md](CONTRIBUTING.md) explains everything step by step, including how to make your first pull request.
 
 ## Learning journal
 
