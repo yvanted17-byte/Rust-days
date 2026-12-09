@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 5 - Functions
+# 30 Days Of Rust: Day 05 - Functions
 
-[<< Day 4](../04_Day_Data_types/04_data_types.md) | [Overview](../README.md) | [Day 6 >>](../06_Day_Control_flow/06_control_flow.md)
+[<< Day 04](../04_Day_Data_types/04_data_types.md) | [Overview](../README.md) | [Day 06 >>](../06_Day_Control_flow/06_control_flow.md)
 
 - [Functions](#functions)
 - [Parameters](#parameters)
@@ -10,7 +10,7 @@
 - [Functions and constants together](#functions-and-constants-together)
 - [Comments that help](#comments-that-help)
 - [Read more](#read-more)
-- [Exercises: Day 5](#exercises-day-5)
+- [Exercises: Day 05](#exercises-day-05)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -177,7 +177,7 @@ fn main() {
 - [Ch. 3.3 Functions](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html)
 - [Ch. 3.4 Comments](https://doc.rust-lang.org/book/ch03-04-comments.html)
 
-## Exercises: Day 5
+## Exercises: Day 05
 
 ### Exercises: Level 1
 
@@ -236,4 +236,4 @@ Add a function that returns a tuple: `fn stats(a: f64, b: f64) -> (f64, f64)` re
 
 ---
 
-[<< Day 4](../04_Day_Data_types/04_data_types.md) | [Overview](../README.md) | [Day 6 >>](../06_Day_Control_flow/06_control_flow.md)
+[<< Day 04](../04_Day_Data_types/04_data_types.md) | [Overview](../README.md) | [Day 06 >>](../06_Day_Control_flow/06_control_flow.md)

@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 9 - Slices
+# 30 Days Of Rust: Day 09 - Slices
 
-[<< Day 8](../08_Day_References_and_borrowing/08_references_and_borrowing.md) | [Overview](../README.md) | [Day 10 >>](../10_Day_Structs/10_structs.md)
+[<< Day 08](../08_Day_References_and_borrowing/08_references_and_borrowing.md) | [Overview](../README.md) | [Day 10 >>](../10_Day_Structs/10_structs.md)
 
 - [Slices](#slices)
 - [A problem without slices](#a-problem-without-slices)
@@ -10,7 +10,7 @@
 - [Useful string slice methods](#useful-string-slice-methods)
 - [Array slices](#array-slices)
 - [Read more](#read-more)
-- [Exercises: Day 9](#exercises-day-9)
+- [Exercises: Day 09](#exercises-day-09)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -160,7 +160,7 @@ fn main() {
 
 - [Ch. 4.3 The Slice Type](https://doc.rust-lang.org/book/ch04-03-slices.html)
 
-## Exercises: Day 9
+## Exercises: Day 09
 
 ### Exercises: Level 1
 
@@ -221,4 +221,4 @@ Shout: RUST MAKES MEMORY SAFE
 
 ---
 
-[<< Day 8](../08_Day_References_and_borrowing/08_references_and_borrowing.md) | [Overview](../README.md) | [Day 10 >>](../10_Day_Structs/10_structs.md)
+[<< Day 08](../08_Day_References_and_borrowing/08_references_and_borrowing.md) | [Overview](../README.md) | [Day 10 >>](../10_Day_Structs/10_structs.md)

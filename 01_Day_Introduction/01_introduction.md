@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 1 - Introduction
+# 30 Days Of Rust: Day 01 - Introduction
 
-[Overview](../README.md) | [Day 2 >>](../02_Day_Guessing_game/02_guessing_game.md)
+[Overview](../README.md) | [Day 02 >>](../02_Day_Guessing_game/02_guessing_game.md)
 
 - [Welcome](#welcome)
 - [What is Rust?](#what-is-rust)
@@ -11,7 +11,7 @@
 - [Comments](#comments)
 - [Reading compiler errors](#reading-compiler-errors)
 - [Read more](#read-more)
-- [Exercises: Day 1](#exercises-day-1)
+- [Exercises: Day 01](#exercises-day-01)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -23,7 +23,7 @@
 
 ## Welcome
 
-Day 1 is about getting Rust running and writing the first program. No big theory yet. By the end of today I want to be able to create a project, run it and change it without feeling lost.
+Day 01 is about getting Rust running and writing the first program. No big theory yet. By the end of today I want to be able to create a project, run it and change it without feeling lost.
 
 ## What is Rust?
 
@@ -128,7 +128,7 @@ fn main() {
 }
 ```
 
-- `let name = "Yvan";` creates a variable. Day 3 is all about variables.
+- `let name = "Yvan";` creates a variable. Day 03 is all about variables.
 - The values after the text fill the `{}` placeholders in order.
 - `{name}` puts the variable directly into the text. This is shorter and easier to read.
 - `print!` works the same way but doesn't add a new line at the end.
@@ -175,7 +175,7 @@ Getting used to this now saves a lot of time later.
 - [Ch. 1.2 Hello, World!](https://doc.rust-lang.org/book/ch01-02-hello-world.html)
 - [Ch. 1.3 Hello, Cargo!](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html)
 
-## Exercises: Day 1
+## Exercises: Day 01
 
 ### Exercises: Level 1
 
@@ -237,4 +237,4 @@ Read your name from the keyboard with `std::io::stdin().read_line` (preview of D
 
 ---
 
-[Overview](../README.md) | [Day 2 >>](../02_Day_Guessing_game/02_guessing_game.md)
+[Overview](../README.md) | [Day 02 >>](../02_Day_Guessing_game/02_guessing_game.md)

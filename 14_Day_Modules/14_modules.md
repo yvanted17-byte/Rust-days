@@ -182,7 +182,7 @@ use calculator_modules::operations;
 
 ## External crates
 
-On Day 2 I added `rand` with `cargo add rand`. External crates are used just like my own modules, with their name as the start of the path: `use rand::RngExt;`. The standard library `std` is a crate too, it's just always there.
+On Day 02 I added `rand` with `cargo add rand`. External crates are used just like my own modules, with their name as the start of the path: `use rand::RngExt;`. The standard library `std` is a crate too, it's just always there.
 
 ## Read more
 

@@ -96,7 +96,7 @@ v.push(4); // error: cannot borrow `v` as mutable because it is also borrowed as
 println!("{first}");
 ```
 
-Why would adding at the end affect the first element? When a vector grows, it might need more space and move all its elements to a new place in memory. `first` would then point to freed memory. The borrow rules from Day 8 prevent this bug.
+Why would adding at the end affect the first element? When a vector grows, it might need more space and move all its elements to a new place in memory. `first` would then point to freed memory. The borrow rules from Day 08 prevent this bug.
 
 ## Looping over a vector
 

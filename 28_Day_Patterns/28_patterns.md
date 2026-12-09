@@ -25,7 +25,7 @@
 
 ## Patterns everywhere
 
-A pattern describes the *shape* of a value. I've used patterns since Day 2 in `match`, but they show up in many more places. Today is a tour of everything patterns can do, so I can read and write Rust code that uses them.
+A pattern describes the *shape* of a value. I've used patterns since Day 02 in `match`, but they show up in many more places. Today is a tour of everything patterns can do, so I can read and write Rust code that uses them.
 
 ## Where patterns appear
 

@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 6 - Control Flow
+# 30 Days Of Rust: Day 06 - Control Flow
 
-[<< Day 5](../05_Day_Functions/05_functions.md) | [Overview](../README.md) | [Day 7 >>](../07_Day_Ownership/07_ownership.md)
+[<< Day 05](../05_Day_Functions/05_functions.md) | [Overview](../README.md) | [Day 07 >>](../07_Day_Ownership/07_ownership.md)
 
 - [Control flow](#control-flow)
 - [if, else if, else](#if-else-if-else)
@@ -11,7 +11,7 @@
 - [for and ranges](#for-and-ranges)
 - [Remainder and FizzBuzz](#remainder-and-fizzbuzz)
 - [Read more](#read-more)
-- [Exercises: Day 6](#exercises-day-6)
+- [Exercises: Day 06](#exercises-day-06)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -222,7 +222,7 @@ The order of the checks matters: `15` must be checked first, otherwise `15` woul
 
 - [Ch. 3.5 Control Flow](https://doc.rust-lang.org/book/ch03-05-control-flow.html)
 
-## Exercises: Day 6
+## Exercises: Day 06
 
 ### Exercises: Level 1
 
@@ -291,4 +291,4 @@ Tool 5: print all primes between 1 and N, 10 per line.
 
 ---
 
-[<< Day 5](../05_Day_Functions/05_functions.md) | [Overview](../README.md) | [Day 7 >>](../07_Day_Ownership/07_ownership.md)
+[<< Day 05](../05_Day_Functions/05_functions.md) | [Overview](../README.md) | [Day 07 >>](../07_Day_Ownership/07_ownership.md)

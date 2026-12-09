@@ -1,6 +1,6 @@
 # 30 Days Of Rust: Day 10 - Structs
 
-[<< Day 9](../09_Day_Slices/09_slices.md) | [Overview](../README.md) | [Day 11 >>](../11_Day_Methods/11_methods.md)
+[<< Day 09](../09_Day_Slices/09_slices.md) | [Overview](../README.md) | [Day 11 >>](../11_Day_Methods/11_methods.md)
 
 - [Structs](#structs)
 - [Changing fields](#changing-fields)
@@ -260,4 +260,4 @@ Print the full array once with `{:#?}` and once with `dbg!` and compare the outp
 
 ---
 
-[<< Day 9](../09_Day_Slices/09_slices.md) | [Overview](../README.md) | [Day 11 >>](../11_Day_Methods/11_methods.md)
+[<< Day 09](../09_Day_Slices/09_slices.md) | [Overview](../README.md) | [Day 11 >>](../11_Day_Methods/11_methods.md)

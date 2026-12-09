@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 2 - Guessing Game
+# 30 Days Of Rust: Day 02 - Guessing Game
 
-[<< Day 1](../01_Day_Introduction/01_introduction.md) | [Overview](../README.md) | [Day 3 >>](../03_Day_Variables/03_variables.md)
+[<< Day 01](../01_Day_Introduction/01_introduction.md) | [Overview](../README.md) | [Day 03 >>](../03_Day_Variables/03_variables.md)
 
 - [A real program on day 2](#a-real-program-on-day-2)
 - [Reading input](#reading-input)
@@ -8,7 +8,7 @@
 - [Comparing numbers](#comparing-numbers)
 - [Looping and handling bad input](#looping-and-handling-bad-input)
 - [Read more](#read-more)
-- [Exercises: Day 2](#exercises-day-2)
+- [Exercises: Day 02](#exercises-day-02)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -46,7 +46,7 @@ Line by line:
 
 - `use std::io;` brings the input/output module into scope, so I can write `io::stdin()` instead of `std::io::stdin()`.
 - `let mut guess = String::new();` creates an empty, growable text. `mut` means the variable can change. Without `mut`, Rust doesn't allow changes.
-- `io::stdin().read_line(&mut guess)` reads one line from the keyboard and appends it to `guess`. The `&mut` gives the function permission to change `guess` (more on Day 8).
+- `io::stdin().read_line(&mut guess)` reads one line from the keyboard and appends it to `guess`. The `&mut` gives the function permission to change `guess` (more on Day 08).
 - `.expect("...")` handles a possible error: if reading fails, the program stops with that message. Good enough for now.
 
 One detail: `read_line` keeps the Enter key at the end of the text. If I type `42`, `guess` contains `"42\n"`.
@@ -159,7 +159,7 @@ fn main() {
 
 - [Ch. 2 Programming a Guessing Game](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html)
 
-## Exercises: Day 2
+## Exercises: Day 02
 
 ### Exercises: Level 1
 
@@ -221,4 +221,4 @@ Save the best score (fewest attempts) while the program runs and print it each r
 
 ---
 
-[<< Day 1](../01_Day_Introduction/01_introduction.md) | [Overview](../README.md) | [Day 3 >>](../03_Day_Variables/03_variables.md)
+[<< Day 01](../01_Day_Introduction/01_introduction.md) | [Overview](../README.md) | [Day 03 >>](../03_Day_Variables/03_variables.md)

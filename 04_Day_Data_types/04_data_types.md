@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 4 - Data Types
+# 30 Days Of Rust: Day 04 - Data Types
 
-[<< Day 3](../03_Day_Variables/03_variables.md) | [Overview](../README.md) | [Day 5 >>](../05_Day_Functions/05_functions.md)
+[<< Day 03](../03_Day_Variables/03_variables.md) | [Overview](../README.md) | [Day 05 >>](../05_Day_Functions/05_functions.md)
 
 - [Every value has a type](#every-value-has-a-type)
 - [Integers](#integers)
@@ -13,7 +13,7 @@
 - [Converting between types](#converting-between-types)
 - [Min and max values](#min-and-max-values)
 - [Read more](#read-more)
-- [Exercises: Day 4](#exercises-day-4)
+- [Exercises: Day 04](#exercises-day-04)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -213,7 +213,7 @@ fn main() {
 
 - [Ch. 3.2 Data Types](https://doc.rust-lang.org/book/ch03-02-data-types.html)
 
-## Exercises: Day 4
+## Exercises: Day 04
 
 ### Exercises: Level 1
 
@@ -279,4 +279,4 @@ Use `checked_mul` to say if the number times 1000 still fits into an `i32`.
 
 ---
 
-[<< Day 3](../03_Day_Variables/03_variables.md) | [Overview](../README.md) | [Day 5 >>](../05_Day_Functions/05_functions.md)
+[<< Day 03](../03_Day_Variables/03_variables.md) | [Overview](../README.md) | [Day 05 >>](../05_Day_Functions/05_functions.md)

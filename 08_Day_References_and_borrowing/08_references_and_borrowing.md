@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 8 - References and Borrowing
+# 30 Days Of Rust: Day 08 - References and Borrowing
 
-[<< Day 7](../07_Day_Ownership/07_ownership.md) | [Overview](../README.md) | [Day 9 >>](../09_Day_Slices/09_slices.md)
+[<< Day 07](../07_Day_Ownership/07_ownership.md) | [Overview](../README.md) | [Day 09 >>](../09_Day_Slices/09_slices.md)
 
 - [The problem from yesterday](#the-problem-from-yesterday)
 - [References](#references)
@@ -10,7 +10,7 @@
 - [Dangling references](#dangling-references)
 - [Dereferencing](#dereferencing)
 - [Read more](#read-more)
-- [Exercises: Day 8](#exercises-day-8)
+- [Exercises: Day 08](#exercises-day-08)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -83,7 +83,7 @@ fn change(text: &mut String) {
 }
 ```
 
-I already used this on Day 2: `read_line(&mut guess)` borrows `guess` mutably so it can write into it.
+I already used this on Day 02: `read_line(&mut guess)` borrows `guess` mutably so it can write into it.
 
 ## The borrowing rules
 
@@ -178,7 +178,7 @@ For methods like `push_str` Rust does this automatically, that's why `text.push_
 
 - [Ch. 4.2 References and Borrowing](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html)
 
-## Exercises: Day 8
+## Exercises: Day 08
 
 ### Exercises: Level 1
 
@@ -238,4 +238,4 @@ Add `fn is_palindrome(word: &String) -> bool` that ignores upper and lower case 
 
 ---
 
-[<< Day 7](../07_Day_Ownership/07_ownership.md) | [Overview](../README.md) | [Day 9 >>](../09_Day_Slices/09_slices.md)
+[<< Day 07](../07_Day_Ownership/07_ownership.md) | [Overview](../README.md) | [Day 09 >>](../09_Day_Slices/09_slices.md)

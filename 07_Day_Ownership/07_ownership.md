@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 7 - Ownership
+# 30 Days Of Rust: Day 07 - Ownership
 
-[<< Day 6](../06_Day_Control_flow/06_control_flow.md) | [Overview](../README.md) | [Day 8 >>](../08_Day_References_and_borrowing/08_references_and_borrowing.md)
+[<< Day 06](../06_Day_Control_flow/06_control_flow.md) | [Overview](../README.md) | [Day 08 >>](../08_Day_References_and_borrowing/08_references_and_borrowing.md)
 
 - [Why ownership?](#why-ownership)
 - [Stack and heap](#stack-and-heap)
@@ -11,7 +11,7 @@
 - [Ownership and functions](#ownership-and-functions)
 - [Reading ownership errors](#reading-ownership-errors)
 - [Read more](#read-more)
-- [Exercises: Day 7](#exercises-day-7)
+- [Exercises: Day 07](#exercises-day-07)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -153,13 +153,13 @@ This works, but passing a value in and back out every time is annoying. Tomorrow
 The compiler message for a move is very precise. For the `s1`/`s2` example it says that `s1` was moved in one line, used later in another line, and that the move happened because `String` doesn't implement `Copy`. It shows all three places in the code. When I see *borrow of moved value*, I ask:
 
 - Where did the value move? (assignment, function call, loop)
-- Do I really need the old variable? If yes: borrow it (Day 8) or, if it's cheap enough, clone it.
+- Do I really need the old variable? If yes: borrow it (Day 08) or, if it's cheap enough, clone it.
 
 ## Read more
 
 - [Ch. 4.1 What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)
 
-## Exercises: Day 7
+## Exercises: Day 07
 
 ### Exercises: Level 1
 
@@ -217,4 +217,4 @@ Write a short `EXPLANATION.md` in your own words (5-10 sentences) about ownershi
 
 ---
 
-[<< Day 6](../06_Day_Control_flow/06_control_flow.md) | [Overview](../README.md) | [Day 8 >>](../08_Day_References_and_borrowing/08_references_and_borrowing.md)
+[<< Day 06](../06_Day_Control_flow/06_control_flow.md) | [Overview](../README.md) | [Day 08 >>](../08_Day_References_and_borrowing/08_references_and_borrowing.md)

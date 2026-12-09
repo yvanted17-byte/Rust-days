@@ -1,6 +1,6 @@
-# 30 Days Of Rust: Day 3 - Variables
+# 30 Days Of Rust: Day 03 - Variables
 
-[<< Day 2](../02_Day_Guessing_game/02_guessing_game.md) | [Overview](../README.md) | [Day 4 >>](../04_Day_Data_types/04_data_types.md)
+[<< Day 02](../02_Day_Guessing_game/02_guessing_game.md) | [Overview](../README.md) | [Day 04 >>](../04_Day_Data_types/04_data_types.md)
 
 - [Variables](#variables)
 - [Naming rules](#naming-rules)
@@ -10,7 +10,7 @@
 - [Scope](#scope)
 - [Unused variables](#unused-variables)
 - [Read more](#read-more)
-- [Exercises: Day 3](#exercises-day-3)
+- [Exercises: Day 03](#exercises-day-03)
   - [Exercises: Level 1](#exercises-level-1)
   - [Exercises: Level 2](#exercises-level-2)
   - [Exercises: Level 3](#exercises-level-3)
@@ -165,7 +165,7 @@ fn main() {
 
 - [Ch. 3.1 Variables and Mutability](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html)
 
-## Exercises: Day 3
+## Exercises: Day 03
 
 ### Exercises: Level 1
 
@@ -228,4 +228,4 @@ Ask for a favourite number and print it doubled, squared and as text with its nu
 
 ---
 
-[<< Day 2](../02_Day_Guessing_game/02_guessing_game.md) | [Overview](../README.md) | [Day 4 >>](../04_Day_Data_types/04_data_types.md)
+[<< Day 02](../02_Day_Guessing_game/02_guessing_game.md) | [Overview](../README.md) | [Day 04 >>](../04_Day_Data_types/04_data_types.md)

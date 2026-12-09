@@ -104,7 +104,7 @@ fn main() {
 
 ## Lifetime elision
 
-Why didn't I need lifetimes for `first_word(s: &str) -> &str` on Day 9? Because of three *elision rules* that the compiler applies automatically:
+Why didn't I need lifetimes for `first_word(s: &str) -> &str` on Day 09? Because of three *elision rules* that the compiler applies automatically:
 
 1. Each reference parameter gets its own lifetime.
 2. If there is exactly **one** reference parameter, its lifetime is given to all returned references.
