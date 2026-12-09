@@ -253,7 +253,7 @@ Measure the time with `std::time::Instant` for 1 thread vs 4 threads.
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `parallel-word-count` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #38](https://github.com/yvanted17-byte/Rust-days/issues/38). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

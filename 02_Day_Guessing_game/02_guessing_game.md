@@ -222,7 +222,7 @@ Save the best score (fewest attempts) while the program runs and print it each r
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `guess-plus` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #13](https://github.com/yvanted17-byte/Rust-days/issues/13). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

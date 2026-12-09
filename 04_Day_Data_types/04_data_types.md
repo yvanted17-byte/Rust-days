@@ -280,7 +280,7 @@ Use `checked_mul` to say if the number times 1000 still fits into an `i32`.
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `type-explorer` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #15](https://github.com/yvanted17-byte/Rust-days/issues/15). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

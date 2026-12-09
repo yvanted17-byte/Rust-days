@@ -218,7 +218,7 @@ Write a short `EXPLANATION.md` in your own words (5-10 sentences) about ownershi
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `ownership-lab` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #18](https://github.com/yvanted17-byte/Rust-days/issues/18). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

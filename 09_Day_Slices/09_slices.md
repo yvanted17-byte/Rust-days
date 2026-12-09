@@ -222,7 +222,7 @@ Shout: RUST MAKES MEMORY SAFE
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `text-stats` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #20](https://github.com/yvanted17-byte/Rust-days/issues/20). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

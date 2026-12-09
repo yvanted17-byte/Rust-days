@@ -296,7 +296,7 @@ Add `fn average<T: Into<f64> + Copy>(list: &[T]) -> f64` and use it with `u8`, `
 
 ## Community solutions
 
-Finished this day? Share your exercises and your version of `generic-tools` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
+The exercises and the project of this day are numbered as tasks in [issue #30](https://github.com/yvanted17-byte/Rust-days/issues/30). Pick a task there and share your code in the [`solutions/`](solutions/) folder, or have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 
