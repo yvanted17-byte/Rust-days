@@ -70,7 +70,6 @@ Compile and run it in the terminal:
 ```bash
 rustc main.rs
 ./main        # on Windows: .\main.exe
-or
 #or a simple
 cargo run #with root the document containing your file
 ```
@@ -123,7 +122,7 @@ Most of the time `cargo run` is all I need.
 
 ```rust
 fn main() {
-    let name = "Yvan";
+    let name = "Ted";
     let year = 1;
 
     println!("Hello, {}!", name);
@@ -132,7 +131,7 @@ fn main() {
 }
 ```
 
-- `let name = "Yvan";` creates a variable. Day 03 is all about variables.
+- `let name = "Ted";` creates a variable. Day 03 is all about variables.
 - The values after the text fill the `{}` placeholders in order.
 - `{name}` puts the variable directly into the text. This is shorter and easier to read.
 - `print!` works the same way but doesn't add a new line at the end.
@@ -225,7 +224,7 @@ Everything goes in [`greeter/`](greeter/). `Cargo.toml` is already set up and th
 ==============================
   Welcome to my first Rust app
 ==============================
-Name: Yvan | Study: Computer Science
+Name: Ted | Study: Computer Science
 Today's goal: learn Cargo
 ```
 
