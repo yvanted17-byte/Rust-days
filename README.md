@@ -1,46 +1,66 @@
-# Rust Days
+# 30 Days Of Rust
 
-This is where I learn Rust, one topic at a time. Every day covers a part of [The Rust Programming Language](https://doc.rust-lang.org/book/) (the official Rust book) and ends with a small project that I build myself, so I can check if I really understood it.
-
-A "day" means one study session, not one calendar day. With uni going on, 3-4 days a week is realistic for me, so the whole plan will take more than 20 days, and that's fine.
-
-## Progress
-
-Done: **0 / 20**
-
-| Day | Topic | Project | Status | Finished |
-|:-:|---|---|:-:|:-:|
-| 01 | [Setup, Hello World and Cargo](day01-setup-hello-cargo/README.md) | [`greeter`](day01-setup-hello-cargo/greeter/) | todo | |
-| 02 | [Programming a Guessing Game](day02-guessing-game/README.md) | [`guess-plus`](day02-guessing-game/guess-plus/) | todo | |
-| 03 | [Variables, Data Types and Functions](day03-variables-types-functions/README.md) | [`unit-converter`](day03-variables-types-functions/unit-converter/) | todo | |
-| 04 | [Control Flow: if, loop, while, for](day04-control-flow/README.md) | [`number-tools`](day04-control-flow/number-tools/) | todo | |
-| 05 | [Ownership](day05-ownership/README.md) | [`ownership-lab`](day05-ownership/ownership-lab/) | todo | |
-| 06 | [References, Borrowing and Slices](day06-references-slices/README.md) | [`text-stats`](day06-references-slices/text-stats/) | todo | |
-| 07 | [Structs and Methods](day07-structs/README.md) | [`grade-book`](day07-structs/grade-book/) | todo | |
-| 08 | [Enums, Option and match](day08-enums-match/README.md) | [`enum-calculator`](day08-enums-match/enum-calculator/) | todo | |
-| 09 | [Packages, Crates and Modules](day09-modules-crates/README.md) | [`calculator-modules`](day09-modules-crates/calculator-modules/) | todo | |
-| 10 | [Common Collections: Vec, String, HashMap](day10-collections/README.md) | [`employee-directory`](day10-collections/employee-directory/) | todo | |
-| 11 | [Error Handling: panic!, Result and ?](day11-error-handling/README.md) | [`config-reader`](day11-error-handling/config-reader/) | todo | |
-| 12 | [Generics and Traits](day12-generics-traits/README.md) | [`shapes`](day12-generics-traits/shapes/) | todo | |
-| 13 | [Lifetimes](day13-lifetimes/README.md) | [`text-highlighter`](day13-lifetimes/text-highlighter/) | todo | |
-| 14 | [Writing Automated Tests](day14-testing/README.md) | [`tested-stack`](day14-testing/tested-stack/) | todo | |
-| 15 | [I/O Project: minigrep](day15-minigrep/README.md) | [`minigrep-plus`](day15-minigrep/minigrep-plus/) | todo | |
-| 16 | [Closures and Iterators](day16-closures-iterators/README.md) | [`student-pipeline`](day16-closures-iterators/student-pipeline/) | todo | |
-| 17 | [Smart Pointers: Box, Rc, RefCell](day17-smart-pointers/README.md) | [`linked-structures`](day17-smart-pointers/linked-structures/) | todo | |
-| 18 | [Fearless Concurrency](day18-concurrency/README.md) | [`parallel-word-count`](day18-concurrency/parallel-word-count/) | todo | |
-| 19 | [Patterns and Matching](day19-patterns/README.md) | [`command-shell`](day19-patterns/command-shell/) | todo | |
-| 20 | [Final Project: Todo CLI](day20-final-project/README.md) | [`todo-cli`](day20-final-project/todo-cli/) | todo | |
+| Day | Topic | Project | Status |
+|:-:|---|---|:-:|
+| 01 | [Introduction](./01_Day_Introduction/01_introduction.md) | `greeter` | todo |
+| 02 | [Guessing Game](./02_Day_Guessing_game/02_guessing_game.md) | `guess-plus` | todo |
+| 03 | [Variables](./03_Day_Variables/03_variables.md) | `profile-card` | todo |
+| 04 | [Data Types](./04_Day_Data_types/04_data_types.md) | `type-explorer` | todo |
+| 05 | [Functions](./05_Day_Functions/05_functions.md) | `unit-converter` | todo |
+| 06 | [Control Flow](./06_Day_Control_flow/06_control_flow.md) | `number-tools` | todo |
+| 07 | [Ownership](./07_Day_Ownership/07_ownership.md) | `ownership-lab` | todo |
+| 08 | [References and Borrowing](./08_Day_References_and_borrowing/08_references_and_borrowing.md) | `name-tools` | todo |
+| 09 | [Slices](./09_Day_Slices/09_slices.md) | `text-stats` | todo |
+| 10 | [Structs](./10_Day_Structs/10_structs.md) | `movie-cards` | todo |
+| 11 | [Methods](./11_Day_Methods/11_methods.md) | `grade-book` | todo |
+| 12 | [Enums and match](./12_Day_Enums_and_match/12_enums_and_match.md) | `enum-calculator` | todo |
+| 13 | [Option and if let](./13_Day_Option_and_if_let/13_option_and_if_let.md) | `contact-lookup` | todo |
+| 14 | [Modules](./14_Day_Modules/14_modules.md) | `calculator-modules` | todo |
+| 15 | [Vectors](./15_Day_Vectors/15_vectors.md) | `shopping-list` | todo |
+| 16 | [Strings](./16_Day_Strings/16_strings.md) | `caesar-cipher` | todo |
+| 17 | [Hash Maps](./17_Day_Hash_maps/17_hash_maps.md) | `employee-directory` | todo |
+| 18 | [Error Handling](./18_Day_Error_handling/18_error_handling.md) | `config-reader` | todo |
+| 19 | [Generics](./19_Day_Generics/19_generics.md) | `generic-tools` | todo |
+| 20 | [Traits](./20_Day_Traits/20_traits.md) | `shapes` | todo |
+| 21 | [Lifetimes](./21_Day_Lifetimes/21_lifetimes.md) | `text-highlighter` | todo |
+| 22 | [Testing](./22_Day_Testing/22_testing.md) | `tested-stack` | todo |
+| 23 | [Minigrep](./23_Day_Minigrep/23_minigrep.md) | `minigrep-plus` | todo |
+| 24 | [Closures](./24_Day_Closures/24_closures.md) | `price-rules` | todo |
+| 25 | [Iterators](./25_Day_Iterators/25_iterators.md) | `student-pipeline` | todo |
+| 26 | [Smart Pointers](./26_Day_Smart_pointers/26_smart_pointers.md) | `linked-structures` | todo |
+| 27 | [Concurrency](./27_Day_Concurrency/27_concurrency.md) | `parallel-word-count` | todo |
+| 28 | [Patterns](./28_Day_Patterns/28_patterns.md) | `command-shell` | todo |
+| 29 | [Cargo and Crates](./29_Day_Cargo_and_crates/29_cargo_and_crates.md) | `json-notes` | todo |
+| 30 | [Final Project](./30_Day_Final_project/30_final_project.md) | `todo-cli` | todo |
 
 Status is one of: `todo`, `in progress`, `done`.
 
+## About this repo
+
+This is my 30-day path through Rust, from "hello world" to a real command line app. I set it up like the popular 30 Days Of Python challenge: one folder per day, and each folder has a lesson, exercises and a small project.
+
+The order follows [The Rust Programming Language](https://doc.rust-lang.org/book/) (the official Rust book), but the topics are cut into smaller pieces so that one day stays doable next to uni. Every lesson links to the book chapters it is based on, so I can read the long version when something isn't clear.
+
+A "day" means one study session, not one calendar day. 3-4 days a week is realistic for me, and that's fine.
+
+## What a day looks like
+
+Every day folder has the same parts:
+
+- **The lesson** (`NN_topic.md`): explanations and small code examples
+- **Exercises** at the end of the lesson, in three levels:
+  - Level 1: small tasks to check that I got the basics
+  - Level 2: a bit more thinking
+  - Level 3: harder, optional when I'm short on time
+- **A project**: a Cargo project in its own folder. `Cargo.toml` is ready and the code files are empty, so I write everything myself.
+
 ## How I work through a day
 
-1. Open the day's folder and read its README.
-2. Read the book chapters. I type the code examples myself instead of copy-pasting them, it sticks much better that way.
-3. Do the warm-up, then build the project inside that day's folder.
-4. Go through the checklist. A day only counts as done when every box is ticked.
-5. Fill in "My notes" at the bottom of the day README, then update the table above (status and date).
-6. Commit and push:
+1. Read the lesson. I type the code examples myself instead of copy-pasting, it sticks much better.
+2. Do the Level 1 and Level 2 exercises (Level 3 if I have time). For quick exercises I use a scratch project: `cargo new scratch`.
+3. Build the project and go through its checklist.
+4. Update the table above and add a line to the learning journal below.
+5. Commit and push:
 
    ```bash
    git add .
@@ -48,7 +68,7 @@ Status is one of: `todo`, `in progress`, `done`.
    git push
    ```
 
-If I don't finish in one session, I just continue next time. Being consistent matters more than being fast.
+If I don't finish a day in one session, I continue next time. Being consistent matters more than being fast.
 
 ## Setup
 
@@ -73,7 +93,7 @@ One line per study session. Short is fine.
 
 ## Milestones
 
-- [ ] Day 05: I understand ownership
-- [ ] Day 10: I can build programs with structs, enums and collections
-- [ ] Day 15: I built my own grep tool
-- [ ] Day 20: I built a real todo app with tests and file storage
+- [ ] Day 07: I understand ownership
+- [ ] Day 15: I can build programs with structs, enums and vectors
+- [ ] Day 23: I built my own grep tool
+- [ ] Day 30: I built a real todo app with tests and file storage
