@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Two string types
 
@@ -256,6 +257,10 @@ Crack mode: try all 26 shifts on an encrypted text and print each result, so you
 - [ ] Upper and lower case both work and wrap around
 - [ ] I used `chars()` and built a new `String`
 - [ ] I can explain why `s[0]` doesn't work in Rust
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `caesar-cipher` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

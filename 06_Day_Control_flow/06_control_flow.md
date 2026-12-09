@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Control flow
 
@@ -288,6 +289,10 @@ Tool 5: print all primes between 1 and N, 10 per line.
 - [ ] I used every loop type at least once
 - [ ] I used `if` as an expression
 - [ ] I know the difference between `..` and `..=`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `number-tools` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

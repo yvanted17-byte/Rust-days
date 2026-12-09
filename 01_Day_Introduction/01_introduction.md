@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Welcome
 
@@ -234,6 +235,10 @@ Read your name from the keyboard with `std::io::stdin().read_line` (preview of D
 - [ ] I can explain the difference between `rustc` and `cargo`
 - [ ] I know where the compiled program lives (`target/debug/`)
 - [ ] `cargo run` works for my greeter
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `greeter` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

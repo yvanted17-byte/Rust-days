@@ -19,6 +19,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Traits
 
@@ -322,6 +323,10 @@ Generic `struct Pair<T> { a: T, b: T }` with method `larger()` only when `T: Par
 - [ ] I wrote a trait with a default method
 - [ ] I used `dyn Trait`
 - [ ] I used a trait bound
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `shapes` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

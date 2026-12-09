@@ -19,6 +19,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Enums
 
@@ -262,6 +263,10 @@ Add `Pow(f64, f64)` and `Sqrt(f64)` (None for negative numbers).
 - [ ] I never used `unwrap()` on user input
 - [ ] My match handles every variant
 - [ ] I used `if let` at least once
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `enum-calculator` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

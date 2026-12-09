@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Two kinds of errors
 
@@ -282,6 +283,10 @@ Implement `std::fmt::Display` for `ConfigError`.
 - [ ] No `unwrap()` on file or user input
 - [ ] I used `?` at least 3 times
 - [ ] I wrote my own error enum
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `config-reader` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Hash maps
 
@@ -271,6 +272,10 @@ Word frequency mode: `Count <sentence>` prints each word and how often it appear
 - [ ] I used `entry().or_insert()`
 - [ ] I used `.get()` instead of `[ ]` where data might be missing
 - [ ] I sorted with `.sort()`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `employee-directory` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

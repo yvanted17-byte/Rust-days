@@ -22,6 +22,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Every value has a type
 
@@ -276,6 +277,10 @@ Use `checked_mul` to say if the number times 1000 still fits into an `i32`.
 - [ ] I can name the default integer and float types
 - [ ] I know the difference between a tuple and an array
 - [ ] I know why `300 as u8` is 44
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `type-explorer` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

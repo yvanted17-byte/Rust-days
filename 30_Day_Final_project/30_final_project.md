@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## The last day
 
@@ -287,6 +288,10 @@ Use the `serde` + `serde_json` crates to store tasks as JSON, or `clap` for argu
 - [ ] 10+ tests pass
 - [ ] No `unwrap()` on user input or files
 - [ ] README explains how to use it
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `todo-cli` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

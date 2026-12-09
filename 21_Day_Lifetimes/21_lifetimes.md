@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## What lifetimes are about
 
@@ -221,6 +222,10 @@ Function `longest_line<'a>(text: &'a str) -> &'a str`.
 - [ ] I can explain what `'a` means in one sentence
 - [ ] My struct holds a reference
 - [ ] I fixed at least one lifetime error myself
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `text-highlighter` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

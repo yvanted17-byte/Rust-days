@@ -19,6 +19,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Slices
 
@@ -218,6 +219,10 @@ Shout: RUST MAKES MEMORY SAFE
 - [ ] No `.clone()` in my code
 - [ ] I can explain why two `&mut` at once is forbidden
 - [ ] I know why `&str` parameters are better than `&String`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `text-stats` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

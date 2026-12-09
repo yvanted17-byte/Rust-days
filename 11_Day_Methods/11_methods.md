@@ -18,6 +18,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Methods
 
@@ -252,6 +253,10 @@ A `Course` struct holding `Vec<Student>` with method `best_student(&self) -> Opt
 - [ ] I used `&self` and `&mut self`
 - [ ] I wrote a `new` function
 - [ ] I can print a struct with `{:#?}`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `grade-book` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

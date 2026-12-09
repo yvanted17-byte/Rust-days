@@ -22,6 +22,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Iterators
 
@@ -283,6 +284,10 @@ Group students by course into a HashMap using `fold`.
 - [ ] No `for` loops in the calculations
 - [ ] I used a closure that captures a variable
 - [ ] I can explain lazy iterators
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `student-pipeline` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

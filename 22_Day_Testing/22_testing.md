@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Why write tests?
 
@@ -265,6 +266,10 @@ Go back to Day 17 and add tests to the directory logic.
 - [ ] At least 10 tests pass
 - [ ] I wrote tests before code
 - [ ] I have an integration test
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `tested-stack` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

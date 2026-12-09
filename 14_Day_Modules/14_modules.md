@@ -20,6 +20,7 @@
   - [Expected folder structure](#expected-folder-structure)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Why modules?
 
@@ -247,6 +248,10 @@ Add a nested module `operations::advanced` with Pow and Sqrt.
 - [ ] main.rs is under 30 lines
 - [ ] I can explain `pub` vs private
 - [ ] I know the difference between `crate::` and `super::`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `calculator-modules` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

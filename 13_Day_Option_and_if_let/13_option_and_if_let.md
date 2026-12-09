@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Option in detail
 
@@ -265,6 +266,10 @@ Command `starts <letter>` that prints every contact whose name starts with that 
 - [ ] No `unwrap()` in my code
 - [ ] I used `match`, `if let` and `let else` at least once each
 - [ ] I can explain why `Option<i32>` and `i32` are different types
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `contact-lookup` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

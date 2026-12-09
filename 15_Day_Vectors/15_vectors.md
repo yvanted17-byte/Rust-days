@@ -22,6 +22,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Vectors
 
@@ -281,6 +282,10 @@ There is no item 7
 - [ ] The program never crashes on a wrong number
 - [ ] I used `push`, `remove`, `retain` and `.get()`
 - [ ] I can explain why I can't `push` while holding a reference to an element
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `shopping-list` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

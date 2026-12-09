@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Structs
 
@@ -257,6 +258,10 @@ Print the full array once with `{:#?}` and once with `dbg!` and compare the outp
 - [ ] I used a normal struct and a tuple struct
 - [ ] I used field init shorthand and struct update syntax
 - [ ] My functions take `&Movie`, not `Movie`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `movie-cards` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

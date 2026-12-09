@@ -21,6 +21,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## What is a smart pointer?
 
@@ -269,6 +270,10 @@ Add `parent: RefCell<Weak<Person>>` and print a child's parent.
 - [ ] I know when to use Box vs Rc
 - [ ] I used RefCell::borrow_mut
 - [ ] I can explain strong_count
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `linked-structures` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

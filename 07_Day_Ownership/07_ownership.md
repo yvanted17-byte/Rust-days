@@ -20,6 +20,7 @@
   - [Example](#example)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Why ownership?
 
@@ -214,6 +215,10 @@ Write a short `EXPLANATION.md` in your own words (5-10 sentences) about ownershi
 - [ ] I can say the 3 rules without looking
 - [ ] I know why `i32` is copied but `String` is moved
 - [ ] I read and understood at least 3 compiler errors
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `ownership-lab` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## The problem: duplicated code
 
@@ -292,6 +293,10 @@ Add `fn average<T: Into<f64> + Copy>(list: &[T]) -> f64` and use it with `u8`, `
 - [ ] Every generic function was used with two different types
 - [ ] I wrote a trait bound with `+`
 - [ ] I can explain why generics don't make the program slower
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `generic-tools` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

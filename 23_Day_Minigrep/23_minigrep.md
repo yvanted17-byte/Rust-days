@@ -20,6 +20,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## A real command line tool
 
@@ -264,6 +265,10 @@ Support searching several files: `minigrep word a.txt b.txt` and show the file n
 - [ ] All logic is in lib.rs
 - [ ] Errors go to stderr
 - [ ] Every flag has a test
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `minigrep-plus` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

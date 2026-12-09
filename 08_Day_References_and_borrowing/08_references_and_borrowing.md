@@ -19,6 +19,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## The problem from yesterday
 
@@ -235,6 +236,10 @@ Add `fn is_palindrome(word: &String) -> bool` that ignores upper and lower case 
 - [ ] No `.clone()` in my code
 - [ ] I used both `&` and `&mut` parameters
 - [ ] I can explain why two `&mut` at the same time are not allowed
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `name-tools` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

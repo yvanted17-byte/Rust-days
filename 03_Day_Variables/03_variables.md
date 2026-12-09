@@ -19,6 +19,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Variables
 
@@ -225,6 +226,10 @@ Ask for a favourite number and print it doubled, squared and as text with its nu
 - [ ] I used `mut` only where a value really changes
 - [ ] I used shadowing to change a type
 - [ ] I can explain the difference between `const` and `let`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `profile-card` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

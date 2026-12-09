@@ -17,6 +17,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## A real program on day 2
 
@@ -218,6 +219,10 @@ Save the best score (fewest attempts) while the program runs and print it each r
 - [ ] I understand why `guess` needs `mut`
 - [ ] I can add a crate to Cargo.toml
 - [ ] I can explain what `match` does
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `guess-plus` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 

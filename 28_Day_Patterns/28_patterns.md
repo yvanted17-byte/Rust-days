@@ -22,6 +22,7 @@
   - [Expected output (roughly)](#expected-output-roughly)
   - [Bonus](#bonus)
   - [Checklist](#checklist)
+- [Community solutions](#community-solutions)
 
 ## Patterns everywhere
 
@@ -301,6 +302,10 @@ Command history: `history` lists previous commands.
 - [ ] I matched on slices
 - [ ] I used a guard and an @ binding
 - [ ] I used `let else` or `while let`
+
+## Community solutions
+
+Finished this day? Share your exercises and your version of `command-shell` in the [`solutions/`](solutions/) folder, and have a look at how others solved it. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how to add your files.
 
 ---
 
