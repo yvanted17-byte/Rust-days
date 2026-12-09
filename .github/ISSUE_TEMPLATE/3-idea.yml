@@ -1,0 +1,23 @@
+name: Idea for an exercise or project
+description: Suggest a new exercise, a project idea or another improvement
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: day
+    attributes:
+      label: Which day? (if it's for a specific day)
+      placeholder: "Day 15"
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should be added or changed, and why would it help learners?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Helping
+      options:
+        - label: I'd like to work on this myself

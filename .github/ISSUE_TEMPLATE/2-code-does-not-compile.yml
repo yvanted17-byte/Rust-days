@@ -1,0 +1,34 @@
+name: Code example doesn't compile
+description: A code example in a lesson gives an error or a wrong result
+title: "[Day XX] Code example doesn't compile"
+labels: ["bug"]
+body:
+  - type: input
+    id: day
+    attributes:
+      label: Which day?
+      placeholder: "Day 12"
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The code
+      description: Paste the code example (or the part that fails).
+      render: rust
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: The error message
+      description: Paste the full output of `cargo run` or `cargo build`.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Rust version
+      description: The output of `rustc --version`
+      placeholder: "rustc 1.97.0"

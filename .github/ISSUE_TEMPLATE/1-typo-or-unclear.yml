@@ -1,0 +1,30 @@
+name: Typo or unclear explanation
+description: Something in a lesson is wrong, confusing or hard to understand
+title: "[Day XX] "
+labels: ["documentation"]
+body:
+  - type: input
+    id: day
+    attributes:
+      label: Which day?
+      placeholder: "Day 07"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Copy the sentence or describe the part of the lesson.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggestion
+      description: How could it be better? (optional)
+  - type: checkboxes
+    id: fix
+    attributes:
+      label: Fixing it
+      options:
+        - label: I'd like to fix this myself in a pull request
