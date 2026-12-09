@@ -88,7 +88,7 @@ If I don't finish a day in one session, I continue next time. Being consistent m
 
 Learning together is more fun, so everyone is welcome to join, beginners too. You can:
 
-- share your solutions in the `solutions/` folder of any day
+- solve tasks from the [daily issues](https://github.com/yvanted17-byte/Rust-days/labels/daily%20tasks) (every exercise has a task number) and share your code in the `solutions/` folder of that day
 - fix typos, unclear explanations or broken code examples
 - add exercises, project ideas or translations
 - pick one of the [open issues](https://github.com/yvanted17-byte/Rust-days/issues), the ones labelled `good first issue` are a good start

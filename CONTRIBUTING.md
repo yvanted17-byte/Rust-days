@@ -4,7 +4,7 @@ Thanks for wanting to help! This repo is a learning project, and everyone is wel
 
 ## Ways to help
 
-- **Share your solutions** for the exercises and projects of a day (see below)
+- **Solve daily tasks** and share your solutions (see below)
 - **Fix mistakes**: typos, broken links, code that doesn't compile, explanations that are hard to understand
 - **Add exercises** or project ideas
 - **Translate** a lesson into another language
@@ -12,9 +12,18 @@ Thanks for wanting to help! This repo is a learning project, and everyone is wel
 
 If you want to work on an issue, write a short comment like "I'd like to do this" so two people don't do the same thing.
 
+## Daily issues and task numbers
+
+Every day of the course has its own issue with the label [`daily tasks`](https://github.com/yvanted17-byte/Rust-days/labels/daily%20tasks), for example "Day 05 - Functions (11 tasks)". In it, every exercise of the lesson and the project has a **task number**:
+
+- Task 1, Task 2, ... are the Level 1, 2 and 3 exercises, in the order of the lesson
+- the last task is the project of that day
+
+To take a task, write a comment in the issue, for example `I'm taking task 3`. Several people can solve the same task, that's fine and interesting to compare. The comment just helps everyone see what's being worked on.
+
 ## Sharing your solutions
 
-Every day folder has a `solutions/` folder. Inside it, create a folder with **your GitHub username** and put your files there:
+Every day folder has a `solutions/` folder. Inside it, create a folder with **your GitHub username** and put one file per task there:
 
 ```text
 05_Day_Functions/
@@ -23,9 +32,12 @@ Every day folder has a `solutions/` folder. Inside it, create a folder with **yo
 └── solutions/
     ├── README.md
     └── your-username/         <- your folder
-        ├── exercises/         <- exercise solutions, for example level1_ex2.rs
-        └── unit-converter/    <- your version of the project (a Cargo project)
+        ├── task01.rs          <- Task 1
+        ├── task02.rs          <- Task 2
+        └── unit-converter/    <- the project (a Cargo project)
 ```
+
+Name the files after the task number with two digits (`task01.rs`, `task09.rs`, `task10.rs`), so they're sorted correctly. A task without code (like "explain in your own words") can be a `.md` file instead, for example `task05.md`.
 
 Rules for solutions:
 
@@ -51,7 +63,7 @@ If you've never made a pull request before, this is all you need.
 3. **Create a branch** for your change:
 
    ```bash
-   git checkout -b day05-solution
+   git checkout -b day05-task03
    ```
 
 4. **Add your files**, for example in `05_Day_Functions/solutions/YOUR-USERNAME/`.
@@ -59,11 +71,11 @@ If you've never made a pull request before, this is all you need.
 
    ```bash
    git add .
-   git commit -m "Add my Day 05 solution"
-   git push origin day05-solution
+   git commit -m "Day 05 - Task 3"
+   git push origin day05-task03
    ```
 
-6. **Open a pull request**: go to your fork on GitHub. A button "Compare & pull request" appears. Click it, fill in the short template and send it.
+6. **Open a pull request**: go to your fork on GitHub. A button "Compare & pull request" appears. Click it, give it a title like `Day 05 - Task 3`, fill in the short template and send it. Mention the daily issue (for example `Part of #16`), but don't write "Closes", because the daily issue stays open for others.
 
 I'll look at it and either merge it or leave a comment. Don't worry about making mistakes, they're easy to fix in a pull request.
 
