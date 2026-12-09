@@ -48,6 +48,20 @@ Rules for solutions:
 5. Comments in your code are welcome. Explaining your thinking helps others.
 6. It's fine if your solution is different from someone else's. There is usually more than one good way.
 
+## Definition of Done
+
+Every issue has a "Definition of Done": the list of things that must be true before a task counts as finished. For the daily tasks it's the same everywhere:
+
+- the solution is in your own folder in that day's `solutions/`, as `taskNN.rs` (or `taskNN.md` for a task without code)
+- it compiles without errors and does what the task asks
+- it's formatted with `rustfmt taskNN.rs` (or `cargo fmt` in a Cargo project)
+- the file starts with a short comment: which task it solves and how to run it
+- the pull request is titled `Day NN - Task N`, mentions the daily issue, all automatic checks are green, and it's merged
+
+Some days add a rule that fits their topic, for example "no `.clone()`" on Days 07-09, "no `unwrap()` on user input" from Day 13 on, "`cargo test` passes" on Days 22-23 and "no `cargo clippy` warnings" on Days 29-30. The project task also needs every step and every checklist item of the project section in the lesson.
+
+When the first solution for a task is merged, its checkbox in the daily issue is ticked. A daily issue is closed when all its tasks are ticked.
+
 ## Step by step: your first pull request
 
 If you've never made a pull request before, this is all you need.
