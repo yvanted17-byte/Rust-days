@@ -70,8 +70,8 @@ Compile and run it in the terminal:
 ```bash
 rustc main.rs
 ./main        # on Windows: .\main.exe
-#or a simple
-cargo run #with root the document containing your file
+# or, more simply, from the folder containing main.rs:
+cargo run
 ```
 
 What's going on here:
