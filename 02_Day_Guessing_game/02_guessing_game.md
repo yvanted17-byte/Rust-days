@@ -50,7 +50,7 @@ Line by line:
 - `io::stdin().read_line(&mut guess)` reads one line from the keyboard and appends it to `guess`. The `&mut` gives the function permission to change `guess` (more on Day 08).
 - `.expect("...")` handles a possible error: if reading fails, the program stops with that message. Good enough for now.
 
-One detail: `read_line` keeps the Enter key at the end of the text. If I type `42`, `guess` contains `"42\n"`.
+One detail: `read_line` keeps the line ending at the end of the text. If I type `42` and press Enter, `guess` may contain `"42\n"`.
 
 ## Using a crate
 
@@ -88,7 +88,7 @@ let guess = String::from("42\n"); // pretend the user typed 42
 let guess: u32 = guess.trim().parse().expect("Please type a number!");
 ```
 
-- `.trim()` removes spaces and the Enter key from both ends.
+- `.trim()` removes whitespace (such as spaces and newlines) from both ends.
 - `.parse()` turns text into a number. `: u32` tells Rust which kind of number we want (a positive whole number).
 - Reusing the name `guess` is called *shadowing*: the new number `guess` replaces the old text `guess`.
 
