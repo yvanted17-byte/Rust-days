@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  rust-check:
+    name: rust-check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the code
+        uses: actions/checkout@v7
+
+      - name: Build all Cargo projects
+        run: |
+          failed=0
+          while IFS= read -r file; do
+            echo "Checking $file"
+            cargo build --manifest-path "$file" || failed=1
+          done < <(find . -name Cargo.toml -not -path '*/target/*')
+          exit $failed
+
+      - name: Compile all task files
+        run: |
+          failed=0
+          mkdir -p /tmp/check
+          while IFS= read -r file; do
+            echo "Checking $file"
+            rustc --edition 2021 --out-dir /tmp/check "$file" || failed=1
+          done < <(find . -path '*/solutions/*' -name 'task*.rs' -not -path '*/target/*')
+          exit $failed
